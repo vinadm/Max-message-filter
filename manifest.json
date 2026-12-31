@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MAX — фильтр сообщений",
+  "version": "0.3.4",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; connect-src 'none'; object-src 'none'"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.max.ru/*"
+      ],
+      "js": [
+        "filter.js"
+      ],
+      "css": [
+        "filter.css"
+      ]
+    }
+  ],
+  "permissions": [
+    "storage"
+  ]
+}

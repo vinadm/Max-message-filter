@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Фильтр сообщений</title>
+<link rel="stylesheet" href="style.css"><body>
+<small>MAX WEB · 0.3.4</small>
+<h2>Фильтр сообщений</h2>
+<p id="hint">Наведите мышь на имя над сообщением без щелчка и снова откройте расширение.</p>
+<button id="pick" disabled>Выбрать имя</button> <button id="cancel" disabled>Отмена</button>
+<article id="preview" hidden>
+<bdi id="who"></bdi><p id="count"></p>
+<p>Одноимённые участники будут скрыты вместе. Проверьте выделенные сообщения.</p>
+<button id="hide">Скрыть сообщения с этим именем в этой группе</button></article>
+<h3>Имена в этой группе</h3><section></section>
+<button id="pause">Отключить фильтр</button> <button id="wipe">Удалить все правила</button>
+<p id="warn" hidden>Удалить правила во всех группах? <button id="yes">Да, удалить всё</button></p>
+<details><summary>Диагностика</summary>
+<strong id="status"></strong>
+<p>Для проверки аватара нажмите «Проверить аватар» и наведите на него мышь без Alt.</p>
+<button id="check">Проверить структуру</button> <button id="arm" disabled>Проверить аватар</button>
+<pre id="report"></pre></details>
+<script src="popup.js"></script></body></html>
