@@ -3,11 +3,11 @@ async function show(action){
   try{
     const [tab]=await chrome.tabs.query({active:true,currentWindow:true})
     const d=await chrome.tabs.sendMessage(tab.id,{action})
-    if(d?.version!=='0.3.4') throw Error()
+    if(d?.version!=='0.3.5') throw Error()
     await controls(d,tab.id)
     const e=d.events
     $('#report').textContent=[
-      'Скрипт 0.3.4 загружен · Группа '+(+d.group)+' · запуск (arm) '+(+d.started)+' · активен '+(+d.armed),
+      'Скрипт 0.3.5 загружен · Группа '+(+d.group)+' · запуск (arm) '+(+d.started)+' · активен '+(+d.armed),
       'Имена: годны / вложены / нет одного автора / контекст / структура / невидимы',
       d.stats.join(' / '),
       'Name mode: '+(+d.picking)+' | selected: '+(+!!d.pick)+' | matched: '+d.matchCount,
@@ -28,7 +28,7 @@ async function show(action){
     $('#hint').textContent='Обновите вкладку группы MAX.'
     $('#pick').disabled=true
     $('#preview').hidden=true
-    $('#status').textContent='Скрипт 0.3.4 не отвечает. Обновите вкладку MAX.'
+    $('#status').textContent='Скрипт 0.3.5 не отвечает. Обновите вкладку MAX.'
     $('#report').textContent='Запуск (arm) 0'
     $('#arm').disabled=$('#cancel').disabled=true
   }

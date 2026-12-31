@@ -191,6 +191,6 @@
       !boxes?'Нет messageWrapper':!counts[0]?'Отсев: '+reasons[counts.indexOf(Math.max(...counts))]:
       !started?'Проверка аватара не запущена':!armed?last:!events.pointerover&&!events.pointermove?'Нет событий мыши':
       last||(events.other?'Указатель вне области аватара':'События только вне wrapper')
-    reply({version:"0.3.4",scope:key(),pick,picking,matchCount,stats,group,started,armed,status,last:last||(!selected&&events.outside?'вне wrapper':''),events:{...events},boxes,total,loose,parent,legacy,counts,labels:reasons})
+    reply({version:"0.3.5",scope:key(),pick,picking,matchCount,stats,group,started,armed,status,last:last||(!selected&&events.outside?'вне wrapper':''),events:{...events},boxes,total,loose,parent,legacy,counts,labels:reasons})
   })
 })()
